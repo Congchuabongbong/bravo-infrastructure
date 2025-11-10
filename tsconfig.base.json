@@ -14,7 +14,17 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@bravo/core": ["libs/core/src/index.ts"],
+      "@bravo-infra/core/helper": ["libs/core/helper/src/index.ts"],
+      "@bravo/ui": ["libs/ui/src/index.ts"],
+      "@bravo-infra/ui/bravo-control-base": [
+        "libs/ui/bases/bravo-control-base/src/index.ts"
+      ],
+      "@bravo-infra/ui/bravo-button-base": [
+        "libs/ui/bases/bravo-button-base/src/index.ts"
+      ]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
